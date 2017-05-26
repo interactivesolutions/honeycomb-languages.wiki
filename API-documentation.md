@@ -19,9 +19,9 @@
 ## Data params
 | Key | Required | Type | Example | Description |
 |---|---|---|---|---|
-| content | yes | bool | 1 | Enable or disable content language. Which languages are available for content |
-| front_end | yes | bool | 1 | Enable or disable Front End language. Which languages are available for user interface. |
-| back_end | yes | bool | 1 | Enable or disable Front End language. Which languages will be available for system administrator |
+| content | optional | bool | 1 | Enable or disable content language. Which languages are available for content |
+| front_end | optional | bool | 1 | Enable or disable Front End language. Which languages are available for user interface. |
+| back_end | optional | bool | 1 | Enable or disable Front End language. Which languages will be available for system administrator |
 
 ### Examples
 
